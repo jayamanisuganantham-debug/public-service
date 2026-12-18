@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Service Finder — Project Starter</title>
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+      <h1>Service Finder</h1>
+      <nav aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="services-heading" id="services">
+        <h2 id="services-heading">Find a public service</h2>
+        <form>
+          <label for="service-category">Choose a category</label>
+          <select id="service-category" name="category">
+            <option value="">Select a category</option>
+            <option value="health">Health</option>
+            <option value="education">Education</option>
+            <option value="transport">Transport</option>
+          </select>
+          <button type="submit">Search services</button>
+        </form>
+        <p aria-live="polite">Choose a category to search for services.</p>
+      </section>
+
+      <section aria-labelledby="about-heading" id="about">
+        <h2 id="about-heading">About this starter</h2>
+        <p>This semantic HTML starter will be expanded in the next internship tasks.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built as an accessibility-first project foundation.</p>
+    </footer>
+  </body>
+</html>

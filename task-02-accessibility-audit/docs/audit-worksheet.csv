@@ -1,0 +1,6 @@
+Issue ID,Category,Issue,Evidence,Severity,Recommended fix,Owner,Status
+A11Y-01,Structure,No clearly exposed page-level heading,"First exposed headings were Government Schemes and Find Personalised Schemes; no single page-topic h1 was exposed.",High,"Add one descriptive h1 and maintain logical heading levels.",Front-end team,Open
+A11Y-02,Landmarks,Main content not exposed as a main landmark,"Central content appeared as generic group id content rather than main.",High,"Use <main id=main-content> for the page's primary content.",Front-end team,Open
+A11Y-03,Navigation,Top service links have no labelled navigation landmark,"Service links were exposed as topBarServiceList, a generic list.",Medium,"Wrap links with <nav aria-label=Government services>.",Front-end team,Open
+A11Y-04,Keyboard,No initial skip-to-content control,"No Skip to main content control was exposed before header controls and repeated links.",High,"Add a skip link that becomes visible on focus and targets #main-content.",Front-end team,Open
+A11Y-05,Screen reader,Possible repeated NIC logo announcement,"Footer exposed both NIC logo image name and nearby text identifying the same logo.",Medium,"Use one accessible label; make the redundant visual logo decorative where appropriate.",Content and front-end teams,Open
